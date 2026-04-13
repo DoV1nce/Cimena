@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+* {
+    margin: 0px;
+    padding: 0px;
+}
+body {
+    background-color: rgb(51, 51, 51);
+}
+header {
+    background-color: rgb(30, 30, 226);
+    padding: 15px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    height: 60px;
+    width: auto;
+    color: whitesmoke;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+
+    & a, a:visited, a:active{
+        color: whitesmoke;
+        text-decoration: none;
+        font-size: 40px;
+        margin: 30px;
+        transition: all 0.5s ease;
+    }
+    & a:hover {
+        color: rgb(212, 145, 56);
+        text-shadow: 2px 3px 30px black;
+        font-size: 50px;
+        margin: 45px;
+    }
+}
+article {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+form {
+    margin: 50px;
+}
+legend, label {
+    color: whitesmoke;
+    margin: 5px;
+}
+fieldset {
+    background-color: rgba(30, 30, 226, 0.5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.pergunta {
+    margin: 15px;
+}
+</style>
+<body>
+    <header>
+        <h1>CIMENA</h1>
+        <nav>
+            <h1>
+                <a href="index.html">Inicio</a>
+            </h1>
+        </nav>
+    </header>
+    <article>
+        <form action="">
+            <fieldset>
+                <legend>Criar conta</legend>
+
+                <div class="pergunta">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" required>
+                </div>
+                <div class="pergunta">
+                    <label for="sNome">Sobrenome:</label>
+                    <input type="text" id="sNome" name="sNome" required>
+                </div>
+                <div class="pergunta">
+                    <label for="email">Email:</label>
+                    <input type="email" name="email" id="email" required>
+                </div>
+                <div class="pergunta">
+                    <label for="senha">Senha:</label>
+                    <input type="password" name="senha" id="senha" required>
+                </div>
+                <div class="pergunta">
+                    <label for="cpf">CPF:</label>
+                    <input type="text" name="cpf" id="cpf">
+                </div>
+                <div class="pergunta">
+                    <label for="dataNasc">Data de nascimento:</label>
+                    <input type="date" name="dataNasc" id="dataNasc">
+                </div>
+                <div class="pergunta">
+                    <input type="submit" value="Criar">
+                </div>
+            </fieldset>
+        </form>
+
+        <form action="">
+            <fieldset>
+                <legend>Conectar conta</legend>
+                <div class="pergunta">
+                    <label for="emailL">Email:</label>
+                    <input type="email" name="email" id="emailL" required>
+                </div>
+                <div class="pergunta">
+                    <label for="senhaL">Senha:</label>
+                    <input type="password" name="senha" id="senhaL" required>
+                </div>
+                <div class="pergunta">
+                    <input type="submit" value="Entrar">
+                </div>
+            </fieldset>
+        </form>
+    </article>
+</body>
+</html>
